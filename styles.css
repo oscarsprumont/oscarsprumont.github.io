@@ -42,8 +42,10 @@ p {
 body {
    
   /*background-color: #FFFEE5; */
-  background-color: #F1EAD8;
+ /* background-color: #F1EAD8;  */
   /* background-color: #FAF9F6;  */
+   background-color: #F0E6D6; 
+
 }
 
 .main-content {
@@ -183,6 +185,10 @@ a.class7 {
 }
 
 @media only screen and (max-width: 550px) and (min-width: 200px){
+body {
+    background-color: #FAF9F6;
+  }
+
   .big-container-left {
     flex: 100%;
   }
